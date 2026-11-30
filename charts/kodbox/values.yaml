@@ -234,7 +234,7 @@ db:
     # here; MARIADB_AUTO_UPGRADE upgrades the data on start.
     registry: docker.io
     repository: library/mariadb
-    tag: "12.3.3"
+    tag: "12.3.4"
     digest: ""
     pullPolicy: IfNotPresent
   args:
